@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "0 */12 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
 
 permissions:
   contents: write
@@ -12,14 +14,70 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: yoshi389111/github-profile-3d-contrib@latest
+      - name: Draw 3D calendar
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USER_NAME: ${{ github.repository_owner }}
+        run: |
+          mkdir -p dist
+          python3 <<'PY'
+          import os, json, datetime as dt, urllib.request
+
+          now = dt.datetime.now(dt.timezone.utc)
+          # last 26 weeks, starting on a Sunday
+          start = (now - dt.timedelta(days=(now.weekday() + 1) % 7 + 25 * 7)).replace(hour=0, minute=0, second=0)
+          f = "%Y-%m-%dT%H:%M:%SZ"
+          q = (f'{{ user(login:"{os.environ["USER_NAME"]}") {{ contributionsCollection(from:"{start.strftime(f)}", to:"{now.strftime(f)}") '
+               '{ totalCommitContributions contributionCalendar { weeks { contributionDays { date weekday contributionCount } } } } } }')
+          req = urllib.request.Request("https://api.github.com/graphql", data=json.dumps({"query": q}).encode(),
+                                       headers={"Authorization": "bearer " + os.environ["TOKEN"]})
+          c = json.load(urllib.request.urlopen(req))["data"]["user"]["contributionsCollection"]
+          weeks = c["contributionCalendar"]["weeks"]
+          top = max([d["contributionCount"] for w in weeks for d in w["contributionDays"]] + [1])
+
+          s = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" font-family="Arial, sans-serif">',
+               '<rect width="900" height="340" rx="14" fill="#0d1117" stroke="#30363d"/>',
+               f'<text x="30" y="52" font-size="34" font-weight="bold" fill="#3fb950">{c["totalCommitContributions"]}<tspan font-size="22" fill="#f0f6fc"> commits</tspan></text>',
+               '<text x="870" y="50" font-size="18" text-anchor="end" fill="#8b949e">last 6 months</text>']
+
+          def poly(pts, color):
+              return '<polygon points="%s" fill="%s"/>' % (" ".join(f"{x:.1f},{y:.1f}" for x, y in pts), color)
+
+          col, sx, sy, size = 31, 13, 19, 25
+          last = ""
+          for row in range(7):
+              for i, w in enumerate(weeks):
+                  for d in w["contributionDays"]:
+                      if d["weekday"] != row:
+                          continue
+                      n = d["contributionCount"]
+                      h = 4 + (n / top) ** 0.5 * 100 if n else 4
+                      x = 24 + i * col + (6 - row) * sx
+                      y = 170 + row * sy
+                      dx, dy = sx * .8, sy * .8
+                      up, front, side = ("#56d364", "#2ea043", "#196c2e") if n else ("#2b3138", "#20262d", "#171b21")
+                      a, b = (x, y - h), (x + size, y - h)
+                      cc, e = (x + size - dx, y - h + dy), (x - dx, y - h + dy)
+                      faces = (poly([b, cc, (cc[0], cc[1] + h), (b[0], b[1] + h)], side)
+                               + poly([e, cc, (cc[0], cc[1] + h), (e[0], e[1] + h)], front)
+                               + poly([a, b, cc, e], up))
+                      if n:
+                          faces = (f'<g>{faces}<animateTransform attributeName="transform" type="translate" '
+                                   f'values="0 -14;0 0" dur="{0.4 + i * 0.04:.2f}s"/></g>')
+                      s.append(faces)
+          for i, w in enumerate(weeks):
+              m = dt.date.fromisoformat(w["contributionDays"][0]["date"]).strftime("%b")
+              if m != last and i < len(weeks) - 1:
+                  if i or weeks[1]["contributionDays"][0]["date"][5:7] == w["contributionDays"][0]["date"][5:7]:
+                      s.append(f'<text x="{24 + i * col}" y="322" font-size="18" fill="#8b949e">{m}</text>')
+                  last = m
+          s.append("</svg>")
+          open("dist/profile-3d.svg", "w").write("".join(s))
+          PY
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir: profile-3d-contrib
+          build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
