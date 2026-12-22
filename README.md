@@ -24,8 +24,7 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GITHUB-PRIYANSHUBISHTME-010409?style=for-the-badge&logo=github&logoColor=white&labelColor=30363d)](https://github.com/priyanshubishtme)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-c4572c?style=for-the-badge&logo=vercel&logoColor=white&labelColor=30363d)](https://priyanshubishtme.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-c4572c?style=for-the-badge&logo=vercel&logoColor=white&labelColor=30363d)](https://fulldreams.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0a66c2?style=for-the-badge&labelColor=30363d)](https://linkedin.com/in/priyanshubishtme)
 
 </div>
