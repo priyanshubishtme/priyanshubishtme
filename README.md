@@ -1,30 +1,45 @@
 <div align="center">
 
-![Priyanshu Bisht — frontend developer and builder](assets/hero.svg?v=1)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg?v=4">
+  <img src="assets/hero.svg?v=4" alt="Priyanshu Bisht, software developer" width="100%">
+</picture>
 
-![About Priyanshu](assets/about-life.svg?v=1)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/typing-mobile.svg?v=4">
+  <img src="assets/typing.svg?v=4" alt="Software developer now learning data science and machine learning" width="100%">
+</picture>
 
-![Priyanshu's technology stack](assets/stack.svg?v=1)
+[![GitHub](https://img.shields.io/badge/GITHUB-PRIYANSHUBISHTME-010409?style=for-the-badge&logo=github&logoColor=white&labelColor=30363d)](https://github.com/priyanshubishtme)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-c4572c?style=for-the-badge&logo=vercel&logoColor=white&labelColor=30363d)](https://priyanshubishtme.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0a66c2?style=for-the-badge&labelColor=30363d)](https://linkedin.com/in/priyanshubishtme)
+[![YouTube](https://img.shields.io/badge/YOUTUBE-WATCH-c4302b?style=for-the-badge&logo=youtube&logoColor=white&labelColor=30363d)](https://youtube.com/@priyanshubishtme)
+[![Email](https://img.shields.io/badge/EMAIL-SAY%20HI-238636?style=for-the-badge&logo=gmail&logoColor=white&labelColor=30363d)](mailto:priyanshubisht.me@gmail.com)
 
 </div>
 
-## Selected projects
+## About me
 
-| Project | Focus | Technical implementation |
-|---|---|---|
-| [AshaPure](https://github.com/priyanshubishtme/ashapur_customer) | Dairy commerce with shopping, checkout, subscriptions, and role-based access. | React frontend, Node.js backend, MongoDB data store. |
-| [Arena Self-Driving](https://github.com/priyanshubishtme/arena-self-driving) | Autonomous highway-driving simulator with a tabular SARSA agent. | Python, Gymnasium environment, FastAPI control surface. |
-| [ZenAlert — SIH26178](https://github.com/priyanshubishtme/zen-alert) | Environmental early-warning dashboard plus sensor-node simulation. | FastAPI, MapLibre, Three.js; ESP32-S2 node and KiCad PCB design. |
-| [LinkPulse](https://github.com/priyanshubishtme/pulse) | Governed short links, campaigns, QR generation, analytics, and admin controls. | React, Express, TypeScript, PostgreSQL, Prisma; Redis is optional. |
-| [Stardela](https://github.com/priyanshubishtme/stardela) | Daily Colour Binary and Guzzle puzzles across three difficulty levels. | React 19, TypeScript, Vite, Vitest. |
-| [Little Universe Portfolio](https://github.com/priyanshubishtme/cool-website) | Route-based portfolio inside an explorable foothill town with a visual fallback. | Three.js, Rapier physics, Vite. |
+I'm a software developer from Uttarakhand who likes making useful things and making them clear. Next up: data science and machine learning.
 
-## Contribution activity
+## At a glance
 
-![GitHub contribution activity](https://raw.githubusercontent.com/priyanshubishtme/priyanshubishtme/output/github-snake.svg?v=1)
+| | |
+|:-:|---|
+| **6** | projects built |
+| **1** | hackathon build (SIH) |
+| **4h** | daily learning goal |
+| **2** | next tracks: data science and ML |
 
-## Connect
+## Tech stack
 
-| [Portfolio](https://priyanshubishtme.netlify.app/) | [LinkedIn](https://linkedin.com/in/priyanshubishtme) | [YouTube](https://youtube.com/@priyanshubishtme) | [Email](mailto:priyanshubisht.me@gmail.com) |
-|---|---|---|---|
+<div align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="https://skillicons.dev/icons?i=js,ts,py,html,css,react,nodejs,java&theme=dark&perline=4">
+  <img src="https://skillicons.dev/icons?i=js,ts,py,html,css,react,nodejs,java&theme=dark" alt="JavaScript, TypeScript, Python, HTML, CSS, React, Node.js, Java">
+</picture>
+</div>
 
+## Contribution snake
+
+<img src="https://raw.githubusercontent.com/priyanshubishtme/priyanshubishtme/output/github-snake-dark.svg" alt="Contribution snake" width="100%">
