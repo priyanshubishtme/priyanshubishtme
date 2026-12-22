@@ -15,7 +15,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=priyanshubishtme&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true" alt="Priyanshu's GitHub stats" width="480">
+<img src="https://github-readme-stats.vercel.app/api?username=priyanshubishtme&show_icons=true&theme=github_dark&hide_border=true&v=2" alt="Priyanshu's GitHub stats" width="480">
 
 </div>
 
