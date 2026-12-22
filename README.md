@@ -11,16 +11,14 @@
 </picture>
 </div>
 
-## At a glance
+## GitHub stats
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/PROJECTS-15-1f6feb?style=for-the-badge&labelColor=30363d" alt="15 projects built">
-<img src="https://img.shields.io/badge/HACKATHONS-7-238636?style=for-the-badge&labelColor=30363d" alt="7 hackathon builds">
-<img src="https://img.shields.io/badge/HACKATHON%20WINS-3-9e6a03?style=for-the-badge&labelColor=30363d" alt="3 time hackathon winner">
-<img src="https://img.shields.io/badge/NEXT-DATA%20%2B%20ML-8957e5?style=for-the-badge&labelColor=30363d" alt="Next: data science and ML">
+<img src="https://github-readme-stats.vercel.app/api?username=priyanshubishtme&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true" alt="Priyanshu's GitHub stats" width="480">
 
 </div>
+
 
 ## Connect
 
