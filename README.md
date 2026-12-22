@@ -13,11 +13,10 @@
 </div>
 
 
-## Contribution snake
 
-<img src="https://raw.githubusercontent.com/priyanshubishtme/priyanshubishtme/output/github-snake-dark.svg" alt="Contribution snake" width="100%">
+## Activity
 
-
+<img src="https://raw.githubusercontent.com/priyanshubishtme/priyanshubishtme/output/activity.svg" alt="Monthly commits over the last 12 months" width="100%">
 ## At a glance
 
 <div align="center">
