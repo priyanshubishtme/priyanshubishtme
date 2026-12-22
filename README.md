@@ -11,10 +11,6 @@
 </picture>
 </div>
 
-## Activity
-
-<img src="https://raw.githubusercontent.com/priyanshubishtme/priyanshubishtme/output/profile-3d.svg" alt="Commits and 3D contribution calendar, last 6 months" width="100%">
-
 ## At a glance
 
 <div align="center">
