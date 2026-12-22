@@ -23,15 +23,6 @@
 
 </div>
 
-## Tech stack
-
-<div align="center">
-<picture>
-  <source media="(max-width: 600px)" srcset="https://skillicons.dev/icons?i=js,ts,py,html,css,react,nodejs,java&theme=dark&perline=4">
-  <img src="https://skillicons.dev/icons?i=js,ts,py,html,css,react,nodejs,java&theme=dark" alt="JavaScript, TypeScript, Python, HTML, CSS, React, Node.js, Java">
-</picture>
-</div>
-
 ## Contribution snake
 
 <img src="https://raw.githubusercontent.com/priyanshubishtme/priyanshubishtme/output/github-snake-dark.svg" alt="Contribution snake" width="100%">
