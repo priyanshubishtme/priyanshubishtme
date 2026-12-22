@@ -13,7 +13,7 @@
 
 ## Activity
 
-<img src="https://raw.githubusercontent.com/priyanshubishtme/priyanshubishtme/output/profile-night-green.svg" alt="3D contribution calendar" width="100%">
+<img src="https://raw.githubusercontent.com/priyanshubishtme/priyanshubishtme/output/profile-3d.svg" alt="Commits and 3D contribution calendar, last 6 months" width="100%">
 
 ## At a glance
 
