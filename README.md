@@ -9,15 +9,11 @@
   <source media="(max-width: 600px)" srcset="assets/typing-mobile.svg?v=4">
   <img src="assets/typing.svg?v=4" alt="Software developer now learning data science and machine learning" width="100%">
 </picture>
-
 </div>
-
-
 
 ## Activity
 
-<img src="https://raw.githubusercontent.com/priyanshubishtme/priyanshubishtme/output/activity.svg" alt="Monthly commits over the last 12 months" width="100%">
-
+<img src="https://raw.githubusercontent.com/priyanshubishtme/priyanshubishtme/output/profile-night-green.svg" alt="3D contribution calendar" width="100%">
 
 ## At a glance
 
