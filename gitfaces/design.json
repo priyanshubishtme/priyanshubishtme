@@ -1,0 +1,13 @@
+{
+  "username": "priyanshubishtme",
+  "images": [
+    {
+      "path": "gitfaces/card-1.svg",
+      "src": "/api/widget/moth/priyanshubishtme.svg?palette=jewel&accent=purple"
+    },
+    {
+      "path": "gitfaces/card-2.svg",
+      "src": "/api/widget/skyline/priyanshubishtme.svg?palette=jewel&accent=purple"
+    }
+  ]
+}
