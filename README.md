@@ -1,30 +1,36 @@
-<div align="center">
+<p align="center">
+  <img width="820" src="gitfaces/card-1.svg" alt="Pixel moth" />
+</p>
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg?v=4">
-  <img src="assets/hero.svg?v=4" alt="Priyanshu Bisht, software developer" width="100%">
-</picture>
+### Tech stack
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/typing-mobile.svg?v=4">
-  <img src="assets/typing.svg?v=4" alt="Software developer now learning data science and machine learning" width="100%">
-</picture>
-</div>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,py,html,css&theme=dark" alt="Tech stack icons" />
+</p>
 
-## GitHub stats
+<p align="center">
+  <img width="820" src="gitfaces/card-2.svg" alt="Activity skyline" />
+</p>
 
-<div align="center">
+<!-- gitfaces:projects cards * -->
 
-<img src="https://github-readme-stats.vercel.app/api?username=priyanshubishtme&show_icons=true&theme=github_dark&hide_border=true&v=2" alt="Priyanshu's GitHub stats" width="480">
+### Featured repositories
 
-</div>
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/priyanshubishtme/ai-persona"><strong>ai-persona</strong></a><br/>View project on GitHub<br/><br/><code>JavaScript</code> · ★ 2 · 0 forks</td>
+<td width="50%"><a href="https://github.com/priyanshubishtme/yooznnnan"><strong>yooznnnan</strong></a><br/>RAG - SAURAV SINGH MEHTA , DESIGN - ROHIT SINGH RAWAT, DISHI &amp; AKSHITA - FRONTEND<br/><br/><code>TypeScript</code> · ★ 1 · 0 forks</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/priyanshubishtme/AccessFix"><strong>AccessFix</strong></a><br/>View project on GitHub<br/><br/><code>JavaScript</code> · ★ 1 · 0 forks</td>
+<td width="50%"><a href="https://github.com/priyanshubishtme/zen-coders"><strong>zen-coders</strong></a><br/>View project on GitHub<br/><br/><code>JavaScript</code> · ★ 1 · 0 forks</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/priyanshubishtme/pulse"><strong>pulse</strong></a><br/>LinkPulse is a link management platform for creating short links, protecting and governing redirects, ge…<br/><br/><code>TypeScript</code> · ★ 1 · 0 forks</td>
+<td width="50%"><a href="https://github.com/priyanshubishtme/stardela"><strong>stardela</strong></a><br/>View project on GitHub<br/><br/><code>TypeScript</code> · ★ 1 · 0 forks</td>
+</tr>
+</table>
 
+<!-- /gitfaces:projects -->
 
-## Connect
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-c4572c?style=for-the-badge&logo=vercel&logoColor=white&labelColor=30363d)](https://fulldreams.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0a66c2?style=for-the-badge&labelColor=30363d)](https://linkedin.com/in/priyanshubishtme)
-
-</div>
+[![Portfolio](https://img.shields.io/static/v1?label=Portfolio&message=Visit&color=C4572B&style=for-the-badge&logo=vercel&logoColor=white)](https://fulldreams.netlify.app/) [![LinkedIn](https://img.shields.io/static/v1?label=LinkedIn&message=Connect&color=0A66C2&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshubishtme)
