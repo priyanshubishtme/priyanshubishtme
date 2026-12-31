@@ -27,6 +27,17 @@
 
 <sub>GitFaces calculates these scores from public GitHub activity. Cards refresh daily.</sub>
 
+<details>
+<summary>More activity charts</summary>
+
+<p>
+  <img width="49%" src="https://raw.githubusercontent.com/priyanshubishtme/priyanshubishtme/output/activity.svg" alt="GitHub activity chart">
+  <img width="49%" src="https://raw.githubusercontent.com/priyanshubishtme/priyanshubishtme/output/profile-3d.svg" alt="Three-dimensional contribution calendar">
+</p>
+<img width="100%" src="https://raw.githubusercontent.com/priyanshubishtme/priyanshubishtme/output/github-snake-dark.svg" alt="Animated snake tracing GitHub contributions">
+
+</details>
+
 [![Portfolio](https://img.shields.io/static/v1?label=Portfolio&message=Visit&color=C4572B&style=for-the-badge&logo=vercel&logoColor=white)](https://fulldreams.netlify.app/) [![LinkedIn](https://img.shields.io/static/v1?label=LinkedIn&message=Connect&color=0A66C2&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshubishtme)
 
 [Accessibility tools](https://github.com/priyanshubishtme/AccessFix) · [Profile cards](https://github.com/priyanshubishtme/git-faces) · [Code and asset terms](NOTICE.md)
