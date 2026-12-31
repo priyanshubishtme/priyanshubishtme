@@ -1,3 +1,11 @@
+# Priyanshu Bisht
+
+I build tools for web accessibility and developer workflows. Here are three projects you can try.
+
+- **[AccessFix](https://github.com/priyanshubishtme/AccessFix)** scans HTML for accessibility issues. [Try the sample](https://github.com/priyanshubishtme/AccessFix#quick-start) to preview a repair and rescan it without an AI key.
+- **[GitFaces](https://github.com/priyanshubishtme/git-faces)** turns public GitHub activity into SVG cards like the ones below.
+- **[Opportunity Desk](https://github.com/priyanshubishtme/reso)** finds job and hackathon leads in student email and drafts replies for review.
+
 <p align="left">
   <img width="820" src="gitfaces/card-1.svg" alt="Pixel moth" />
 </p>
