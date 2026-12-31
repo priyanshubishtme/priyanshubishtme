@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="604" height="144" viewBox="0 0 604 144" role="img" aria-label="Priyanshu Bisht GitHub Trophies">
+        <rect x="0.5" y="0.5" width="603" height="143" rx="6" fill="#100D1B" stroke="#382B5E" />
+        <g transform="translate(18, 20)">
+            <rect width="104" height="104" rx="6" fill="#221A3A" stroke="#382B5E" />
+            <text x="52" y="24" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#8E80BA">STARS</text>
+            <text x="52" y="64" text-anchor="middle" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#32D296">B</text>
+            <text x="52" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#F8F5FF">10</text>
+          </g><g transform="translate(134, 20)">
+            <rect width="104" height="104" rx="6" fill="#221A3A" stroke="#7C4DFF" />
+            <text x="52" y="24" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#8E80BA">ACTIVITY</text>
+            <text x="52" y="64" text-anchor="middle" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#7C4DFF">S</text>
+            <text x="52" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#F8F5FF">1.3k</text>
+          </g><g transform="translate(250, 20)">
+            <rect width="104" height="104" rx="6" fill="#221A3A" stroke="#7C4DFF" />
+            <text x="52" y="24" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#8E80BA">REPOS</text>
+            <text x="52" y="64" text-anchor="middle" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#7C4DFF">S</text>
+            <text x="52" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#F8F5FF">41</text>
+          </g><g transform="translate(366, 20)">
+            <rect width="104" height="104" rx="6" fill="#221A3A" stroke="#382B5E" />
+            <text x="52" y="24" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#8E80BA">STREAK</text>
+            <text x="52" y="64" text-anchor="middle" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#32D296">B</text>
+            <text x="52" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#F8F5FF">9d</text>
+          </g><g transform="translate(482, 20)">
+            <rect width="104" height="104" rx="6" fill="#221A3A" stroke="#382B5E" />
+            <text x="52" y="24" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#8E80BA">FOLLOWERS</text>
+            <text x="52" y="64" text-anchor="middle" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#32D296">B</text>
+            <text x="52" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#F8F5FF">2</text>
+          </g>
+      </svg>

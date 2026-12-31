@@ -1,18 +1,30 @@
-
 <p align="left">
   <img width="820" src="gitfaces/card-1.svg" alt="Pixel moth" />
 </p>
-
-
-
 
 <p align="left">
   <img width="820" src="gitfaces/card-2.svg" alt="Activity skyline" />
 </p>
 
-<!-- gitfaces:projects cards * -->
+### GitHub achievements
 
+<a href="https://github.com/priyanshubishtme?achievement=pull-shark&amp;tab=achievements"><img height="72" src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark"></a>
+<a href="https://github.com/priyanshubishtme?achievement=yolo&amp;tab=achievements"><img height="72" src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="YOLO"></a>
 
+[View achievements on GitHub](https://github.com/priyanshubishtme?tab=achievements)
+
+### GitFaces milestones
+
+<p>
+  <img width="820" src="gitfaces/card-3.svg" alt="GitFaces scores for stars, activity, public repositories, streak and followers">
+</p>
+
+<p>
+  <img width="49%" src="gitfaces/card-4.svg" alt="Primary languages across public repositories">
+  <img width="49%" src="gitfaces/card-5.svg" alt="Public contributions by day of the week">
+</p>
+
+<sub>GitFaces calculates these scores from public GitHub activity. Cards refresh daily.</sub>
 
 [![Portfolio](https://img.shields.io/static/v1?label=Portfolio&message=Visit&color=C4572B&style=for-the-badge&logo=vercel&logoColor=white)](https://fulldreams.netlify.app/) [![LinkedIn](https://img.shields.io/static/v1?label=LinkedIn&message=Connect&color=0A66C2&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshubishtme)
 

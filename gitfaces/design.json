@@ -8,6 +8,18 @@
     {
       "path": "gitfaces/card-2.svg",
       "src": "/api/widget/skyline/priyanshubishtme.svg?palette=jewel&accent=purple"
+    },
+    {
+      "path": "gitfaces/card-3.svg",
+      "src": "/api/widget/trophies/priyanshubishtme.svg?palette=jewel&accent=purple"
+    },
+    {
+      "path": "gitfaces/card-4.svg",
+      "src": "/api/widget/ring/priyanshubishtme.svg?palette=jewel&accent=purple"
+    },
+    {
+      "path": "gitfaces/card-5.svg",
+      "src": "/api/widget/rhythm/priyanshubishtme.svg?palette=jewel&accent=purple"
     }
   ]
 }
