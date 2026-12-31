@@ -8,6 +8,7 @@
 
 ### GitHub achievements
 
+<a href="https://github.com/priyanshubishtme?achievement=quickdraw&amp;tab=achievements"><img height="72" src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" alt="Quickdraw"></a>
 <a href="https://github.com/priyanshubishtme?achievement=pull-shark&amp;tab=achievements"><img height="72" src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark"></a>
 <a href="https://github.com/priyanshubishtme?achievement=yolo&amp;tab=achievements"><img height="72" src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="YOLO"></a>
 
