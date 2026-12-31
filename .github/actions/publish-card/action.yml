@@ -1,0 +1,32 @@
+name: Publish profile SVG
+description: Update a single file on the shared output branch
+inputs:
+  filename:
+    description: Generated file in dist
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Validate and publish
+      shell: bash
+      env:
+        CARD: ${{ inputs.filename }}
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        set -euo pipefail
+        case "$CARD" in
+          activity.svg|profile-3d.svg|github-snake-dark.svg) ;;
+          *) exit 1 ;;
+        esac
+        python3 -c 'import sys, xml.etree.ElementTree as ET; assert ET.parse(sys.argv[1]).getroot().tag == "{http://www.w3.org/2000/svg}svg"' "dist/$CARD"
+        endpoint="repos/$GITHUB_REPOSITORY/contents/$CARD"
+        blob=$(git hash-object "dist/$CARD")
+        for delay in 1 2 4 8; do
+          current=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/output" | jq -r '.tree[] | select(.path == env.CARD) | .sha')
+          if [[ "$blob" == "$current" ]]; then exit 0; fi
+          if jq -n --rawfile svg "dist/$CARD" --arg name "$CARD" --arg sha "$current" \
+            '{message: ("Refresh " + $name), branch: "output", content: ($svg | @base64)} + (if $sha == "" then {} else {sha: $sha} end)' | \
+            gh api --silent --method PUT "$endpoint" --input -; then exit 0; fi
+          sleep "$delay"
+        done
+        exit 1
