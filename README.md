@@ -1,5 +1,11 @@
 # Priyanshu Bisht
 
+Data analyst & developer working on data mining, pipelines and practical tools with Python, MySQL and JavaScript.
+
+## Selected projects
+- [Arena Self-Driving](https://github.com/priyanshubishtme/arena-self-driving): Compare DQN and SARSA on a simulated highway using shared human demonstrations and evaluation conditions.
+- [FieldStamp OCR](https://github.com/priyanshubishtme/fieldstamp-ocr): Check field photo watermarks locally, compare edits and export a ZIP and Excel report.
+
 <p align="left">
   <img width="820" src="gitfaces/card-1.svg" alt="Pixel moth" />
 </p>
