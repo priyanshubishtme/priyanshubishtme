@@ -1,6 +1,4 @@
 # Priyanshu Bisht
-Data analyst & developer working on data mining, pipelines and practical tools with Python, MySQL and JavaScript.
-
 
 <p align="left">
   <img width="820" src="gitfaces/card-1.svg" alt="Pixel moth" />
